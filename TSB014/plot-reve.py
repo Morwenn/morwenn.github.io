@@ -124,7 +124,6 @@ axis.set_yticks(yticks, labels=yticklabels)
 
 begin = 0
 cross = 0
-in_run = False
 for idx, (left, right) in enumerate(itertools.pairwise(sequence)):
     if left < cross_target < right or left > cross_target > right:
         pyplot.scatter(
