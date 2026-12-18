@@ -106,7 +106,7 @@ to which we add $$\mathit{Reve}(X)$$ for each newly inserted element.
 The number of such newly inserted elements is $$\lvert X \rvert - \mathit{Reve}(X) - 2$$,
 and the number of other elements in the sequence is logically $$\mathit{Reve}(X) + 2$$.
 Now that all parts of the sum are a function of $$\mathit{Reve}(X)$$,
-we can derive a maximum bound for $$\mathit{Osc}$$ in terms of $$\mathit{Reve}$$ for an even number of elements:
+we can derive a maximum bound for $$\mathit{Osc}(X)$$ in terms of $$\mathit{Reve}(X)$$ when the latter is even:
 
 $$
 \begin{aligned}
@@ -117,7 +117,7 @@ $$
 \end{aligned}
 $$
 
-A similar development for an odd number of elements gives $$\mathit{Osc}(X) \le \mathit{Reve}(X) \cdot (\lvert X \rvert - \frac{\mathit{Reve}(X)}{2} - 1) - \frac{1}{2}$$.
+A similar development when $$\mathit{Reve}(X)$$ is odd gives $$\mathit{Osc}(X) \le \mathit{Reve}(X) \cdot (\lvert X \rvert - \frac{\mathit{Reve}(X)}{2} - 1) - \frac{1}{2}$$.
 
 ## Conclusion
 
