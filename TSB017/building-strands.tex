@@ -1,0 +1,33 @@
+\documentclass[margin=0.25cm]{standalone}
+\usepackage{tikz, pgf}
+\usetikzlibrary{arrows, arrows.meta}
+\pagestyle{empty}
+
+\begin{document}
+\begin{tikzpicture}
+
+\tikzstyle{every node}=[draw,shape=rectangle,minimum width=0.75cm,minimum height=0.75cm,anchor=center];
+
+\node (in6) at (1*0.75,1.5){6};
+\node (in9) at (2*0.75,1.5){9};
+\node (in1) at (3*0.75,1.5){1};
+
+\node (out6) at (1*0.75,0){6};
+\node (out9) at (2*0.75,0){9};
+\node (out1) at (1*0.75,-1*.75){1};
+
+\tikzstyle{every node}=[draw,shape=rectangle,minimum width=0.75cm,minimum height=0.75cm,anchor=center,dashed];
+
+\node (unknown) at (4*0.75,1.5){$x$};
+\node (hypot1) at (3*0.75,0){?};
+\node (hypot2) at (2*0.75,-1*0.75){?};
+\node (hypot3) at (1*0.75,-2*0.75){?};
+
+\tikzstyle{every node}=[draw=none,shape=rectangle,minimum width=0.75cm,minimum height=0.75cm,anchor=center];
+
+\draw (unknown) edge[dashed,out=0,in=0,-{Latex},out looseness=2, in looseness=2] node[left]{$x \ge 9$} (hypot1);
+\draw (unknown) edge[dashed,out=0,in=0,-{Latex},out looseness=2.5, in looseness=3] node[]{~~~$1 \le x < 9$} (hypot2);
+\draw (unknown) edge[dashed,out=0,in=0,-{Latex},out looseness=3, in looseness=4] node[right]{$x<1$} (hypot3);
+
+\end{tikzpicture}
+\end{document}
