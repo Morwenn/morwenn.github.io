@@ -116,12 +116,12 @@ it's natural to wonder where this new measure fits in the partial ordering of me
 
 ![Conjectured complete partial ordering of measures of disorder]({{ site.baseurl }}/assets/images/TSB013/partial-ordering-conjecture.png){:.centered}
 
-This time around, we are not going to compare $$\mathit{Strands}$$ to all measures in the grpah above.
+This time around, we are not going to compare $$\mathit{Strands}$$ to all measures in the graph above.
 There is actually a much simpler way to find where it fits.
 
 The number of piles when patience sorting a sequence $$X$$ corresponds to the size of the [longest increasing subsequence][las] of $$X$$.
 We use a patience sort with a *flipped* comparator,
-so the number of strands logically corresponds to the size of the longest *decreasing* subsequence * $$X$$.
+so the number of strands logically corresponds to the size of the longest *decreasing* subsequence $$X$$.
 And *that* happens to match $$\mathit{SUS}(X)$$, the number of shuffled up-sequences that make up a sequence $$X$$.
 That measure of presortedness was described as follows by Levcopoulos and Petersson in *Sorting Shuffled Monotone Sequences*:
 
